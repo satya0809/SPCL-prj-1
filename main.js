@@ -106,10 +106,10 @@ contactForm.addEventListener('submit', (e) => {
         isValid = false;
     }
 
-    // Stop if invalid ❌
+    // Stop if invalid 
     if (!isValid) return;
 
-    // All valid ✅
+    // All valid 
     const submitBtn = contactForm.querySelector('.submit-btn');
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending...';
@@ -117,7 +117,7 @@ contactForm.addEventListener('submit', (e) => {
     setTimeout(() => {
         successMessage.style.display = 'block';
 
-        contactForm.reset(); // ✅ reset ONLY when valid
+        contactForm.reset(); //  reset ONLY when valid
 
         submitBtn.disabled = false;
         submitBtn.textContent = 'Send Message';
